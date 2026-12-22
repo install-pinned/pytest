@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install pytest from PyPI
-        uses: install-pinned/pytest@5853743e084932bae64a484cdefd1bd20e3b03e9  # 9.2.0
+        uses: install-pinned/pytest@29cd8146031e07da090e1bf1a2deea6b6e386696  # 9.2.0
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
